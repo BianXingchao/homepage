@@ -1,0 +1,161 @@
+# Experience page, one list per section, newest first.
+# when = dates as shown, org = organization, role = position or degree, text = optional details.
+# Then run:  python _source/build.py
+
+[[education]]
+when.en = "Mar 2020 – Aug 2028 (expected)"
+when.zh = "2020.03 – 2028.08（预计）"
+when.ko = "2020.03 – 2028.08 (예정)"
+org.en = "Sungkyunkwan University"
+org.zh = "成均馆大学"
+org.ko = "성균관대학교"
+role.en = "Ph.D. Candidate, Department of Software (Integrated M.S.–Ph.D. Program)"
+role.zh = "软件学系 博士研究生（硕博连读）"
+role.ko = "소프트웨어학과 석박사통합과정 (박사과정)"
+text.en = '''Department of Software, College of Computing; FinTech Convergence Program. My work focuses on microarchitecture security, especially the mesh interconnects of Intel and Arm server processors. I am advised by Prof. <a href="https://scholar.google.com/citations?user=wJDylfAAAAAJ">Hyungmin Cho</a> at <a href="http://cpl.skku.edu/cplpage/">CPL</a> (Computing Platforms Laboratory), <a href="https://www.skku.edu/skku/index.do">SKKU</a>.'''
+text.zh = '''软件融合学院软件学系；金融科技融合专业。研究聚焦微架构安全，尤其是 Intel 与 Arm 服务器处理器的 mesh 互连。导师为<a href="http://cpl.skku.edu/cplpage/">计算平台实验室（CPL）</a>的<a href="https://scholar.google.com/citations?user=wJDylfAAAAAJ">Hyungmin Cho 教授</a>，<a href="https://www.skku.edu/skku/index.do">成均馆大学</a>。'''
+text.ko = '''소프트웨어융합대학 소프트웨어학과, 핀테크융합전공. 마이크로아키텍처 보안, 특히 Intel과 Arm 서버 프로세서의 메시 인터커넥트를 연구하고 있습니다. <a href="https://www.skku.edu/skku/index.do">성균관대학교</a> <a href="http://cpl.skku.edu/cplpage/">컴퓨팅플랫폼연구실(CPL)</a>에서 <a href="https://scholar.google.com/citations?user=wJDylfAAAAAJ">조형민 교수님</a>의 지도를 받고 있습니다.'''
+
+[[education]]
+when.en = "Feb 2016 – Feb 2020"
+when.zh = "2016.02 – 2020.02"
+when.ko = "2016.02 – 2020.02"
+org.en = "Inha University"
+org.zh = "仁荷大学"
+org.ko = "인하대학교"
+role.en = "Bachelor of Engineering in Computer Science and Engineering"
+role.zh = "计算机科学与工程 工学学士"
+role.ko = "컴퓨터공학과 공학사"
+text.en = '''I worked on research projects at <a href="https://imc.hanyang.ac.kr/">NSL</a> (Networked Systems Laboratory), <a href="https://www.inha.ac.kr/kr/index.do">Inha</a> University, advised by Prof. <a href="https://scholar.google.com/citations?user=ThlLifsAAAAJ">Youngtae Noh</a>.'''
+text.zh = '''曾在<a href="https://www.inha.ac.kr/kr/index.do">仁荷大学</a><a href="https://imc.hanyang.ac.kr/">网络系统实验室（NSL）</a>参与科研项目，导师为 <a href="https://scholar.google.com/citations?user=ThlLifsAAAAJ">Youngtae Noh 教授</a>。'''
+text.ko = '''<a href="https://www.inha.ac.kr/kr/index.do">인하대학교</a> <a href="https://imc.hanyang.ac.kr/">네트워크시스템연구실(NSL)</a>에서 <a href="https://scholar.google.com/citations?user=ThlLifsAAAAJ">노영태 교수님</a>의 지도 아래 연구 프로젝트에 참여했습니다.'''
+
+[[research]]
+when.en = "Mar 2020 – Present"
+when.zh = "2020.03 – 至今"
+when.ko = "2020.03 – 현재"
+org.en = "Computing Platforms Laboratory (CPL), SKKU"
+org.zh = "成均馆大学计算平台实验室（CPL）"
+org.ko = "성균관대학교 컴퓨팅플랫폼연구실(CPL)"
+role.en = "Graduate Research Assistant"
+role.zh = "博士研究生（研究助理）"
+role.ko = "대학원생 연구원"
+text.en = "Research on the microarchitecture and security of modern processors: characterizing caches and on-chip mesh interconnects across a range of server processors from multiple vendors, analyzing the side channels and covert channels that these shared resources create, and detecting such attacks (ACM SAC 2025). Also built and maintained the lab's measurement infrastructure."
+text.zh = "研究现代处理器的微架构与安全：刻画多家厂商服务器处理器中的缓存与片上 mesh 互连，分析这些共享资源带来的侧信道与隐蔽信道，并检测此类攻击（ACM SAC 2025）。同时搭建并维护实验室的测量基础设施。"
+text.ko = "현대 프로세서의 마이크로아키텍처와 보안을 연구합니다. 여러 제조사 서버 프로세서의 캐시와 온칩 메시 인터커넥트를 분석하고, 이러한 공유 자원이 만드는 사이드 채널과 커버트 채널을 연구하며, 이러한 공격을 탐지합니다(ACM SAC 2025). 연구실의 측정 인프라도 구축·운영했습니다."
+
+[[research]]
+when.en = "Feb 2019 – Aug 2019"
+when.zh = "2019.02 – 2019.08"
+when.ko = "2019.02 – 2019.08"
+org.en = "Inha University"
+org.zh = "仁荷大学"
+org.ko = "인하대학교"
+role.en = "Undergraduate Research Intern, NSL"
+role.zh = "本科科研实习生，NSL"
+role.ko = "학부연구생, NSL"
+text.en = "Worked on deep-learning-based emotion recognition and a portable, low-energy position tracker for finding missing children and elderly people, advised by Prof. Youngtae Noh."
+text.zh = "从事基于深度学习的情感识别，以及用于寻找走失儿童和老人的便携式低功耗定位器研究，导师为 Youngtae Noh 教授。"
+text.ko = "딥러닝 기반 감정 인식과, 실종 아동 및 노인을 찾기 위한 휴대용 저전력 위치 추적기를 연구했습니다(지도교수: 노영태 교수님)."
+
+[[teaching]]
+when.en = "2018 – 2019"
+when.zh = "2018 – 2019"
+when.ko = "2018 – 2019"
+org.en = "Inha University"
+org.zh = "仁荷大学"
+org.ko = "인하대학교"
+role.en = "Undergraduate Tutor, Inha Tutoring Program"
+role.zh = "本科生辅导教师，仁荷辅导项目"
+role.ko = "학부 튜터, 인하 튜터링 프로그램"
+text.en = "Selected by academic standing. Tutored Discrete Mathematics (Spring 2018) and Introduction to Computer Programming in Python (Fall 2018, Fall 2019)."
+text.zh = "按成绩选拔。辅导离散数学（2018 春）和 Python 程序设计入门（2018 秋、2019 秋）。"
+text.ko = "성적 우수자로 선발되어 이산수학(2018년 봄)과 파이썬 프로그래밍 입문(2018년 가을, 2019년 가을)을 지도했습니다."
+
+[[other]]
+when.en = "Aug 2023 – Feb 2024<br>Aug 2024 – Nov 2024"
+when.zh = "2023.08 – 2024.02<br>2024.08 – 2024.11"
+when.ko = "2023.08 – 2024.02<br>2024.08 – 2024.11"
+org.en = "EnF Advisor Co., Ltd."
+role.en = "Data Analyst Intern"
+role.zh = "数据分析实习生"
+role.ko = "데이터 분석 인턴"
+text.en = "Seoul. Built a results-evaluation system for data-driven performance analysis and analyzed data for a financial-estimation project; maintained NAS and Synology DSM operations."
+text.zh = "首尔。开发结果评估系统，支持数据驱动的绩效分析；参与财务测算项目的数据分析；维护 NAS 与 Synology DSM 运营。"
+text.ko = "서울. 데이터 기반 성과 분석을 위한 결과 평가 시스템을 구축하고 재무 추정 프로젝트의 데이터를 분석했으며, NAS와 Synology DSM 운영을 담당했습니다."
+
+[[other]]
+when.en = "2023 – 2026"
+org.en = "KIISE Computer Systems Society"
+org.zh = "KIISE 计算机系统学会"
+org.ko = "한국정보과학회(KIISE) 컴퓨터시스템소사이어티"
+role.en = "Attendee, Winter Conference (Yongpyong)"
+role.zh = "冬季学术大会参会（龙平）"
+role.ko = "동계학술대회 참가 (용평)"
+
+[[other]]
+when.en = "Sep 2024 – Feb 2026"
+when.zh = "2024.09 – 2026.02"
+when.ko = "2024.09 – 2026.02"
+org.en = "Sungkyunkwan University"
+org.zh = "成均馆大学"
+org.ko = "성균관대학교"
+role.en = "President, Chinese Students Association (Natural Science Campus)"
+role.zh = "自然科学校区中国留学生会会长"
+role.ko = "자연과학캠퍼스 중국인 유학생회 회장"
+
+[[other]]
+when.en = "Jun 2018 – Aug 2018"
+when.zh = "2018.06 – 2018.08"
+when.ko = "2018.06 – 2018.08"
+org.en = "Well-being Health Pharm Trade Company"
+role.en = "Trade Assistant Intern, Incheon"
+role.zh = "贸易助理实习生（仁川）"
+role.ko = "무역 보조 인턴 (인천)"
+
+[[awards]]
+when = "2020–2025"
+text.en = "International Student Scholarship, SKKU (11 semesters), and New International Student Academic Support (2020)"
+text.zh = "成均馆大学外国侨胞（理工科优秀）奖学金（11 个学期）；2020 年春新生外国留学生学业支援"
+text.ko = "성균관대학교 외국인 유학생 장학금 (11학기) 및 신입 외국인 유학생 학업 지원 (2020)"
+
+[[awards]]
+when = "2020–2025"
+text.en = "BK21 Scholarships, SKKU: Convergence Major Fellowship (2020), TA/RA Scholarship (2021), Focused Research Scholarship (2021), Innovative Research Scholarship (2025)"
+text.zh = "成均馆大学 BK21 系列奖学金：融合专业 Fellowship（2020）、TA/RA 奖学金（2021）、研究投入奖学金（2021）、创新研究奖学金（2025）"
+text.ko = "성균관대학교 BK21 장학금: 융합전공 펠로우십(2020), TA/RA 장학금(2021), 연구몰입 장학금(2021), 혁신연구 장학금(2025)"
+
+[[awards]]
+when = "2026"
+text.en = "Research Enrollment Scholarship, SKKU (Spring and Fall)"
+text.zh = "成均馆大学国家事业课题联动研究注册奖学金（春、秋）"
+text.ko = "성균관대학교 국가사업과제 연계 연구등록 장학금 (봄·가을)"
+
+[[awards]]
+when = "2016–2020"
+text.en = "International Scholarship, Inha University (four-year support)"
+text.zh = "仁荷大学国际奖学金（4 年资助）"
+text.ko = "인하대학교 외국인 장학금 (4년 지원)"
+
+[[awards]]
+when = "2021"
+text.en = "Individual Award, SKKU Graduate School of Integrated Security Hackathon"
+text.zh = "SKKU 集成安全研究生院黑客松个人奖"
+text.ko = "성균관대학교 융합보안대학원 해커톤 개인상"
+
+[[awards]]
+when = "2020"
+text.en = "9th place of 267 teams, HAICon 2020 Industrial Control System Security Threat Detection AI Competition"
+text.zh = "HAICon 2020 工业控制系统安全威胁检测 AI 竞赛，267 支队伍中第 9 名"
+text.ko = "HAICon 2020 산업제어시스템 보안위협 탐지 AI 경진대회 267팀 중 9위"
+
+[[awards]]
+when = ""
+text.en = "Third Prize, China–Korea College Student Debate Contest, Embassy of China in the Republic of Korea"
+text.zh = "中韩大学生辩论赛三等奖，中国驻韩国大使馆"
+text.ko = "한중 대학생 토론대회 3등상, 주한 중국대사관"
+
+[languages]
+en = ["Chinese (native)", "Korean (TOPIK Level 6, 2020)", "English (TOEIC 730+, 2019)"]
+zh = ["中文（母语）", "韩语（TOPIK 6 级，2020）", "英语（TOEIC 730+，2019）"]
+ko = ["중국어 (모국어)", "한국어 (TOPIK 6급, 2020)", "영어 (TOEIC 730+, 2019)"]

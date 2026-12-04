@@ -1,0 +1,47 @@
+# Publications, newest first. To add a paper, copy a [[paper]] block, fill it in,
+# put its BibTeX file in bib/, and run:  python _source/build.py
+#
+# key          unique id; the paper's anchor is publications.html#key
+# authors      "Xingchao Bian" is shown in bold
+# type         "conference" or "journal" (the group on the Publications page)
+# details      what follows the venue in the citation (volume, pages)
+# note         optional, shown in parentheses after the year
+# pdf          optional link to the full text
+# image        optional figure from the paper, shown as a thumbnail; image_alt describes it
+# project      optional id of the matching project in research.toml
+# selected     true = also listed under Selected Publications on the home page
+
+[[paper]]
+key = "bian2025detecting"
+title = "Detecting Cache-based Side-Channel Attacks by Leveraging Mesh Interconnect Traffic Monitoring"
+authors = ["Xingchao Bian", "Hyungmin Cho"]
+venue = "Proceedings of the 40th ACM/SIGAPP Symposium on Applied Computing (SAC '25)"
+venue_short = "ACM SAC 2025"
+details = "pp. 1829–1838"
+year = 2025
+type = "conference"
+doi = "10.1145/3672608.3707857"
+pdf = "https://dl.acm.org/doi/pdf/10.1145/3672608.3707857"
+bibtex = "bib/bian2025detecting.bib"
+image = "images/research/sac25-mesh-architecture.png"
+image_alt = "Mesh interconnect of Intel Xeon Scalable processors: core tiles and memory controllers on a grid, and a core tile with its up, down, left and right channels"
+project = "csca-detection"
+selected = true
+
+[[paper]]
+key = "bian2020detecting"
+title = "Detecting Anomalies in Time-Series Data using Unsupervised Learning and Analysis on Infrequent Signatures"
+authors = ["Xingchao Bian"]
+venue = "Journal of IKEEE"
+venue_short = "J. IKEEE 2020"
+details = "24(4), pp. 1011–1016"
+year = 2020
+type = "journal"
+note = "KCI"
+doi = "10.7471/ikeee.2020.24.4.1011"
+pdf = "https://koreascience.or.kr/article/JAKO202009252091939.pdf"
+bibtex = "bib/bian2020detecting.bib"
+image = "images/research/ikeee20-framework.png"
+image_alt = "Overall scheme of the SG-IRA anomaly detection framework: data preprocessing, a stacked GRU model, and analysis of infrequent residuals"
+project = "ics-anomaly-detection"
+selected = true

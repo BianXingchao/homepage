@@ -1,0 +1,210 @@
+# Site-wide content: profile, links, home page, page titles and interface labels.
+#
+# Text written as  key.en / key.zh / key.ko  is shown per language; when zh or ko is
+# missing, the English text is used. Text may contain HTML (links, <em>).
+# After editing any .toml file in this folder, run:  python _source/build.py
+
+[person]
+name.en = "Xingchao Bian"
+name.zh = "卞星超"
+name.ko = "변성초"
+name_note.en = ""                      # shown under the name on the home page
+name_note.zh = "Xingchao Bian"
+name_note.ko = "Xingchao Bian"
+full_name.en = "Xingchao Bian"         # author meta tag and footer
+full_name.zh = "卞星超（Xingchao Bian）"
+full_name.ko = "변성초 (Xingchao Bian)"
+role.en = "Ph.D. Candidate"
+role.zh = "博士研究生"
+role.ko = "박사과정생"
+department.en = "Department of Software"
+department.zh = "软件学系"
+department.ko = "소프트웨어학과"
+university.en = "Sungkyunkwan University (SKKU)"
+university.zh = "成均馆大学（SKKU）"
+university.ko = "성균관대학교 (SKKU)"
+lab.en = "Computing Platforms Lab"
+lab.zh = "计算平台实验室"
+lab.ko = "컴퓨팅플랫폼연구실"
+lab_url = "http://cpl.skku.edu/cplpage/"
+advisor.en = "Prof. Hyungmin Cho"
+advisor.zh = "Hyungmin Cho 教授"
+advisor.ko = "조형민 교수"
+advisor_url = "https://scholar.google.com/citations?user=wJDylfAAAAAJ"
+photo = "images/personal-picture.jpg"
+cv.en = "Xingchao_Bian_CV.pdf"
+cv.zh = "Xingchao_Bian_CV_zh.pdf"
+cv.ko = "Xingchao_Bian_CV_ko.pdf"
+email = "bxc8802@g.skku.edu"
+scholar = "https://scholar.google.com/citations?user=a7Kp6_gAAAAJ"
+orcid = "https://orcid.org/0009-0005-4900-8606"
+github = "https://github.com/BianXingchao"
+address.en = "Computing Platforms Laboratory, Room 85465, Natural Sciences Campus, Sungkyunkwan University, 2066 Seobu-ro, Jangan-gu, Suwon-si, Gyeonggi-do 16419, Republic of Korea"
+address.zh = "韩国京畿道水原市长安区西阜路 2066，成均馆大学自然科学校区，计算平台实验室（85465 室），邮编 16419"
+address.ko = "(16419) 경기도 수원시 장안구 서부로 2066 성균관대학교 자연과학캠퍼스 컴퓨팅플랫폼연구실 (85465호)"
+
+# Person data for Google (JSON-LD on the three home pages). Keep it to what the pages show.
+[jsonld]
+alternate_name.en = "Bian Xingchao"
+alternate_name.zh = "卞星超"
+alternate_name.ko = "변성초"
+affiliation.en = "Sungkyunkwan University"
+affiliation.zh = "成均馆大学"
+affiliation.ko = "성균관대학교"
+affiliation_url = "https://www.skku.edu/skku/index.do"
+knows_about.en = ["Computer Architecture", "Processor Microarchitecture", "Cache Architecture", "Mesh Interconnect", "Hardware Security", "Side Channels", "Covert Channels", "Machine Learning for Security"]
+knows_about.zh = ["计算机体系结构", "处理器微架构", "缓存架构", "片上 mesh 互连", "硬件安全", "侧信道", "隐蔽信道", "机器学习"]
+knows_about.ko = ["컴퓨터 구조", "프로세서 마이크로아키텍처", "캐시 구조", "온칩 메시 인터커넥트", "하드웨어 보안", "사이드 채널", "커버트 채널", "머신러닝"]
+
+[home]
+bio.en = [
+  '''I am a Ph.D. candidate (Integrated M.S.–Ph.D. Program) in the Department of Software at Sungkyunkwan University (SKKU), where I work in the Computing Platforms Laboratory with Prof. Hyungmin Cho.''',
+  '''My research lies at the intersection of computer architecture and hardware security. I study how caches and on-chip mesh interconnects behave in modern server processors, and how these shared resources can leak information through side channels and covert channels. My recent work detects cache-based side-channel attacks by monitoring traffic in the processor's mesh interconnect (<a href="publications.html#bian2025detecting">ACM SAC 2025</a>).''',
+  '''I am always happy to talk about research or possible collaborations. Feel free to <a href="mailto:bxc8802@g.skku.edu">send me an email</a>.''',
+]
+bio.zh = [
+  '''我是成均馆大学（SKKU）软件学系的博士研究生（硕博连读），在计算平台实验室跟随 Hyungmin Cho 教授从事研究。''',
+  '''我的研究位于计算机体系结构与硬件安全的交叉领域：关注现代服务器处理器中缓存与片上 mesh 互连的行为，以及这些共享资源如何通过侧信道和隐蔽信道泄露信息。近期工作通过监测处理器 mesh 互连中的流量来检测基于缓存的侧信道攻击（<a href="publications.html#bian2025detecting">ACM SAC 2025</a>）。''',
+  '''欢迎随时<a href="mailto:bxc8802@g.skku.edu">来信</a>，聊聊研究或探讨合作！''',
+]
+bio.ko = [
+  '''성균관대학교(SKKU) 소프트웨어학과 석박사통합과정에 재학 중인 변성초(Xingchao Bian)입니다. 컴퓨팅플랫폼연구실에서 조형민 교수님의 지도를 받고 있습니다.''',
+  '''컴퓨터 구조와 하드웨어 보안이 만나는 지점을 연구합니다. 현대 서버 프로세서에서 캐시와 온칩 메시 인터커넥트가 어떻게 동작하는지, 그리고 이러한 공유 자원이 사이드 채널과 커버트 채널을 통해 어떻게 정보를 유출할 수 있는지 살펴봅니다. 최근에는 프로세서 메시 인터커넥트의 트래픽을 모니터링하여 캐시 기반 사이드 채널 공격을 탐지하는 연구를 발표했습니다(<a href="publications.html#bian2025detecting">ACM SAC 2025</a>).''',
+  '''연구 이야기나 협업 제안은 언제든 환영합니다. 편하게 <a href="mailto:bxc8802@g.skku.edu">이메일</a> 주세요!''',
+]
+
+[[home.areas]]
+name.en = "Processor Microarchitecture"
+name.zh = "处理器微架构"
+name.ko = "프로세서 마이크로아키텍처"
+text.en = "Understanding the internal organization of modern server processors through measurement on real hardware."
+text.zh = "通过在真实硬件上的测量，理解现代服务器处理器的内部组织。"
+text.ko = "실제 하드웨어 측정을 통해 현대 서버 프로세서의 내부 구조를 이해합니다."
+
+[[home.areas]]
+name.en = "Cache Architecture & On-chip Interconnects"
+name.zh = "缓存架构与片上互连"
+name.ko = "캐시 구조 및 온칩 인터커넥트"
+text.en = "Shared last-level caches and the mesh interconnects that link cores, cache slices and memory controllers."
+text.zh = "共享末级缓存，以及连接核心、缓存切片与内存控制器的片上 mesh 互连。"
+text.ko = "공유 라스트 레벨 캐시와, 코어·캐시 슬라이스·메모리 컨트롤러를 잇는 메시 인터커넥트."
+
+[[home.areas]]
+name.en = "Hardware & Microarchitectural Security"
+name.zh = "硬件与微架构安全"
+name.ko = "하드웨어 및 마이크로아키텍처 보안"
+text.en = "Side channels and covert channels created by shared hardware resources, and how to detect them."
+text.zh = "共享硬件资源带来的侧信道与隐蔽信道，以及相应的检测方法。"
+text.ko = "공유 하드웨어 자원이 만드는 사이드 채널과 커버트 채널, 그리고 그 탐지."
+
+# Research platforms on the home page: the architectures studied and the research areas.
+# Nothing about unpublished work (no status, plans or manuscripts).
+[[home.platforms]]
+name = "Intel Xeon Scalable"
+text.en = '''Mesh-interconnect traffic monitoring for side-channel attack detection on Cascade Lake and Ice Lake processors (<a href="publications.html#bian2025detecting">ACM SAC 2025</a>).'''
+text.zh = '''在 Cascade Lake 与 Ice Lake 处理器上监测 mesh 互连流量、检测侧信道攻击（<a href="publications.html#bian2025detecting">ACM SAC 2025</a>）。'''
+text.ko = '''Cascade Lake 및 Ice Lake 프로세서에서 메시 인터커넥트 트래픽 모니터링을 통한 사이드 채널 공격 탐지 (<a href="publications.html#bian2025detecting">ACM SAC 2025</a>).'''
+
+[[home.platforms]]
+name = "Arm Neoverse"
+text.en = "Caches and on-chip mesh interconnects across multiple Neoverse-based server processors."
+text.zh = "多款基于 Neoverse 的服务器处理器中的缓存与片上 mesh 互连。"
+text.ko = "여러 Neoverse 기반 서버 프로세서의 캐시와 온칩 메시 인터커넥트."
+
+[[home.platforms]]
+name = "NVIDIA Grace"
+text.en = "On-chip fabric of the Grace CPU."
+text.zh = "Grace CPU 的片上互连。"
+text.ko = "Grace CPU의 온칩 패브릭."
+
+# Title and description of each page (what Google shows), and the heading and
+# introduction of the inner pages. In a lead, {scholar}, {orcid} and {cv} become links.
+[pages.index]
+title.en = "Xingchao Bian | Sungkyunkwan University (SKKU)"
+title.zh = "卞星超（Xingchao Bian）| 成均馆大学"
+title.ko = "변성초 (Xingchao Bian) | 성균관대학교"
+description.en = "Xingchao Bian (Bian Xingchao), Ph.D. candidate at Sungkyunkwan University (SKKU), researching computer architecture, processor microarchitecture, and hardware security."
+description.zh = "卞星超（Xingchao Bian），成均馆大学（SKKU）软件学系博士研究生（硕博连读），研究计算机体系结构、处理器微架构与硬件安全。"
+description.ko = "변성초(Xingchao Bian)는 성균관대학교(SKKU) 소프트웨어학과 석박사통합과정 박사과정생으로, 컴퓨터 구조, 프로세서 마이크로아키텍처, 하드웨어 보안을 연구합니다."
+
+[pages.research]
+title.en = "Research | Xingchao Bian"
+title.zh = "研究 | 卞星超（Xingchao Bian）"
+title.ko = "연구 | 변성초 (Xingchao Bian)"
+description.en = "Research of Xingchao Bian (SKKU): server processor microarchitecture, mesh interconnects and networks-on-chip, cache architecture, and side-channel and covert-channel security."
+description.zh = "卞星超（Xingchao Bian，成均馆大学）的研究：服务器处理器微架构、mesh 互连与片上网络、缓存架构，以及侧信道与隐蔽信道安全。"
+description.ko = "변성초(Xingchao Bian, 성균관대학교)의 연구: 서버 프로세서 마이크로아키텍처, 메시 인터커넥트와 온칩 네트워크, 캐시 구조, 사이드 채널 및 커버트 채널 보안."
+heading.en = "Research"
+heading.zh = "研究"
+heading.ko = "연구"
+lead.en = "I study the hardware that programs share inside a server processor, its caches and on-chip mesh interconnect, to understand how it behaves and what it can leak."
+lead.zh = "我研究服务器处理器内部被各个程序共享的硬件——缓存与片上 mesh 互连：理解它们如何运作，以及可能泄露什么。"
+lead.ko = "서버 프로세서 안에서 여러 프로그램이 함께 쓰는 하드웨어, 즉 캐시와 온칩 메시 인터커넥트를 연구합니다. 이들이 어떻게 동작하고 무엇을 유출할 수 있는지 밝히는 것이 목표입니다."
+
+[pages.publications]
+title.en = "Publications | Xingchao Bian"
+title.zh = "论文 | 卞星超（Xingchao Bian）"
+title.ko = "논문 | 변성초 (Xingchao Bian)"
+description.en = "Publications of Xingchao Bian, Ph.D. candidate at Sungkyunkwan University (SKKU), with DOI, PDF and BibTeX links."
+description.zh = "卞星超（Xingchao Bian），成均馆大学博士研究生，发表的论文及 DOI、PDF、BibTeX 链接。"
+description.ko = "성균관대학교 박사과정생 변성초(Xingchao Bian)의 논문 목록과 DOI, PDF, BibTeX 링크."
+heading.en = "Publications"
+heading.zh = "论文"
+heading.ko = "논문"
+lead.en = '''Also listed on <a href="{scholar}">Google Scholar</a> and <a href="{orcid}">ORCID</a>.'''
+lead.zh = '''也可在<a href="{scholar}">谷歌学术</a>与 <a href="{orcid}">ORCID</a> 查看。'''
+lead.ko = '''<a href="{scholar}">구글 스칼라</a>와 <a href="{orcid}">ORCID</a>에서도 확인할 수 있습니다.'''
+
+[pages.experience]
+title.en = "Experience | Xingchao Bian"
+title.zh = "经历 | 卞星超（Xingchao Bian）"
+title.ko = "경력 | 변성초 (Xingchao Bian)"
+description.en = "Education, research experience, teaching, and honors and awards of Xingchao Bian, Ph.D. candidate at Sungkyunkwan University (SKKU)."
+description.zh = "卞星超（Xingchao Bian）的教育背景、科研经历、教学经历与荣誉奖励。"
+description.ko = "변성초(Xingchao Bian)의 학력, 연구 경력, 강의 경험, 수상 및 장학."
+heading.en = "Experience"
+heading.zh = "经历"
+heading.ko = "경력"
+lead.en = '''Education, research and teaching experience, and awards. The full record is in my <a href="{cv}">CV</a>.'''
+lead.zh = '''教育背景、科研与教学经历及获奖情况。完整信息请见<a href="{cv}">简历</a>。'''
+lead.ko = '''학력, 연구·강의 경력, 수상 내역입니다. 전체 내용은 <a href="{cv}">이력서</a>를 참고해 주세요.'''
+
+# Interface labels.
+[ui]
+nav_index = { en = "Home", zh = "首页", ko = "홈" }
+nav_research = { en = "Research", zh = "研究", ko = "연구" }
+nav_publications = { en = "Publications", zh = "论文", ko = "논문" }
+nav_experience = { en = "Experience", zh = "经历", ko = "경력" }
+nav_cv = { en = "CV", zh = "简历", ko = "이력서" }
+nav_label = { en = "Main navigation", zh = "主导航", ko = "주 메뉴" }
+menu = { en = "Menu", zh = "菜单", ko = "메뉴" }
+theme = { en = "Switch between light and dark mode", zh = "切换浅色 / 深色模式", ko = "라이트 / 다크 모드 전환" }
+skip = { en = "Skip to content", zh = "跳到正文", ko = "본문 바로가기" }
+download_cv = { en = "Download CV", zh = "下载简历", ko = "이력서 다운로드" }
+scholar = { en = "Google Scholar", zh = "谷歌学术", ko = "구글 스칼라" }
+advisor = { en = "Advisor: ", zh = "导师：", ko = "지도교수: " }
+about = { en = "About", zh = "简介", ko = "소개" }
+research_areas = { en = "Research Areas", zh = "研究方向", ko = "연구 분야" }
+more_research = { en = "Research projects →", zh = "研究项目 →", ko = "연구 프로젝트 →" }
+selected_publications = { en = "Selected Publications", zh = "代表性论文", ko = "주요 논문" }
+more_publications = { en = "All publications →", zh = "全部论文 →", ko = "전체 논문 →" }
+research_platforms = { en = "Research Platforms", zh = "研究平台", ko = "연구 플랫폼" }
+news = { en = "News", zh = "动态", ko = "소식" }
+project = { en = "Project", zh = "项目介绍", ko = "연구 소개" }
+research_themes = { en = "Research Themes", zh = "研究主题", ko = "연구 주제" }
+projects = { en = "Projects", zh = "研究项目", ko = "연구 프로젝트" }
+earlier_work = { en = "Earlier Work", zh = "早期工作", ko = "이전 연구" }
+background = { en = "Research Background", zh = "研究背景", ko = "연구 배경" }
+problem = { en = "Research Problem", zh = "研究问题", ko = "연구 문제" }
+approach = { en = "Research Approach", zh = "研究方法", ko = "연구 방법" }
+contributions = { en = "Key Contributions", zh = "主要贡献", ko = "주요 기여" }
+platforms = { en = "Experimental Platforms", zh = "实验平台", ko = "실험 플랫폼" }
+related_publications = { en = "Related Publications", zh = "相关论文", ko = "관련 논문" }
+conference_papers = { en = "Conference Papers", zh = "会议论文", ko = "학술대회 논문" }
+journal_papers = { en = "Journal Papers", zh = "期刊论文", ko = "학술지 논문" }
+education = { en = "Education", zh = "教育背景", ko = "학력" }
+research_experience = { en = "Research Experience", zh = "科研经历", ko = "연구 경력" }
+teaching = { en = "Teaching", zh = "教学经历", ko = "강의 경험" }
+other_experience = { en = "Other Experience", zh = "其他经历", ko = "기타 경력" }
+awards = { en = "Honors, Awards & Scholarships", zh = "荣誉、奖励与奖学金", ko = "수상 및 장학" }
+languages = { en = "Languages", zh = "语言能力", ko = "언어" }

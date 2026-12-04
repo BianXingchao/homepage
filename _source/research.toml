@@ -1,0 +1,146 @@
+# Research page: themes first, then projects in the order written here.
+# Published work only: unpublished projects, their ideas and their results stay off the site.
+#
+# Project fields
+#   id              anchor (research.html#id); publications.toml links to it via `project`
+#   status          "published" (label style); status_text is the label
+#   themes          ids of the [[theme]] entries below
+#   earlier         true = listed under "Earlier Work"
+#   figure          optional image with figure_alt and figure_caption
+#   background, problem, approach, contributions (a list), platforms
+#   publications    keys from publications.toml
+# Then run:  python _source/build.py
+
+[[theme]]
+id = "microarchitecture"
+name.en = "Server Processor Microarchitecture"
+name.zh = "服务器处理器微架构"
+name.ko = "서버 프로세서 마이크로아키텍처"
+text.en = "How the cores, caches and memory system of many-core server processors are organized, characterized by measurement on real hardware."
+text.zh = "多核服务器处理器中核心、缓存与内存系统的组织方式，基于真实硬件上的测量进行刻画。"
+text.ko = "매니코어 서버 프로세서의 코어, 캐시, 메모리 시스템 구성을 실제 하드웨어 측정으로 분석합니다."
+
+[[theme]]
+id = "interconnect"
+name.en = "Mesh Interconnect / Network-on-Chip"
+name.zh = "Mesh 互连 / 片上网络"
+name.ko = "메시 인터커넥트 / 온칩 네트워크"
+text.en = "The on-chip networks that link cores, cache slices and memory controllers: their topology, routing and traffic."
+text.zh = "连接核心、缓存切片与内存控制器的片上网络：拓扑、路由与流量。"
+text.ko = "코어, 캐시 슬라이스, 메모리 컨트롤러를 연결하는 온칩 네트워크의 토폴로지, 라우팅, 트래픽."
+
+[[theme]]
+id = "cache"
+name.en = "Cache Architecture"
+name.zh = "缓存架构"
+name.ko = "캐시 구조"
+text.en = "Shared last-level caches that are split into slices, and how physical addresses are distributed across those slices."
+text.zh = "按切片划分的共享末级缓存，以及物理地址在各切片间的分布方式。"
+text.ko = "슬라이스로 나뉜 공유 라스트 레벨 캐시와, 물리 주소가 각 슬라이스에 분산되는 방식."
+
+[[theme]]
+id = "security"
+name.en = "Microarchitectural Security"
+name.zh = "微架构安全"
+name.ko = "마이크로아키텍처 보안"
+text.en = "Security implications of the hardware resources that programs, tenants and cores share."
+text.zh = "程序、租户与核心之间共享的硬件资源所带来的安全问题。"
+text.ko = "프로그램, 테넌트, 코어가 함께 쓰는 하드웨어 자원의 보안 문제."
+
+[[theme]]
+id = "side-channel"
+name.en = "Side-Channel and Covert-Channel Research"
+name.zh = "侧信道与隐蔽信道研究"
+name.ko = "사이드 채널 및 커버트 채널 연구"
+text.en = "What shared caches and interconnects can leak between programs, and how attacks that exploit them can be detected."
+text.zh = "共享缓存与互连会在程序之间泄露什么，以及如何检测利用它们的攻击。"
+text.ko = "공유 캐시와 인터커넥트가 프로그램 사이에서 무엇을 유출할 수 있는지, 그리고 이를 악용하는 공격을 어떻게 탐지할 수 있는지 연구합니다."
+
+[[project]]
+id = "csca-detection"
+status = "published"
+status_text.en = "Published · ACM SAC 2025"
+status_text.zh = "已发表 · ACM SAC 2025"
+status_text.ko = "게재 · ACM SAC 2025"
+themes = ["interconnect", "cache", "security", "side-channel"]
+title.en = "Detecting Cache Side-Channel Attacks through Mesh-Interconnect Traffic"
+title.zh = "基于 mesh 互连流量的缓存侧信道攻击检测"
+title.ko = "메시 인터커넥트 트래픽 기반 캐시 사이드 채널 공격 탐지"
+figure = "images/research/sac25-mesh-architecture.png"
+figure_alt.en = "Diagram of a mesh interconnect: core tiles and memory controllers on a grid, and one core tile whose router has up, down, left and right channels"
+figure_caption.en = "Mesh interconnect of Intel Xeon Scalable processors: (a) mesh layout; (b) a core tile with its four mesh channels. Figure 1 of the SAC '25 paper (CC BY 4.0)."
+figure_caption.zh = "Intel Xeon Scalable 处理器的 mesh 互连：(a) mesh 布局；(b) 核心 tile 及其四个方向的 mesh 通道。图片来自 SAC '25 论文图 1（CC BY 4.0）。"
+figure_caption.ko = "Intel Xeon Scalable 프로세서의 메시 인터커넥트: (a) 메시 레이아웃, (b) 코어 타일과 네 방향의 메시 채널. SAC '25 논문의 그림 1 (CC BY 4.0)."
+background.en = "Cache-based side-channel attacks infer a victim's memory accesses from timing differences in a shared cache and can leak secrets such as cryptographic keys. Many detectors monitor hardware performance counters, but their accuracy drops when other applications run alongside the attacker and the victim, which is the normal situation on shared servers and in the cloud."
+background.zh = "基于缓存的侧信道攻击利用共享缓存中的访问时间差推断受害者的内存访问，可能泄露密钥等敏感信息。许多检测方法依赖硬件性能计数器，但当攻击者与受害者之外还有其他应用同时运行时——这正是共享服务器与云环境中的常态——它们的准确率会明显下降。"
+background.ko = "캐시 기반 사이드 채널 공격은 공유 캐시의 접근 시간 차이로 피해자의 메모리 접근을 추론하며, 암호 키와 같은 민감한 정보를 유출할 수 있습니다. 많은 탐지 기법이 하드웨어 성능 카운터를 관찰하지만, 공격자·피해자와 함께 다른 애플리케이션이 실행되면 정확도가 크게 떨어집니다. 공유 서버와 클라우드에서는 이것이 일반적인 상황입니다."
+problem.en = "Can cache side-channel attacks be detected reliably on a fully loaded multi-core server, where concurrent workloads mask the signals that existing detectors rely on?"
+problem.zh = "在满负载的多核服务器上，并发负载会掩盖现有检测方法所依赖的信号，此时能否可靠地检测缓存侧信道攻击？"
+problem.ko = "동시 실행 워크로드가 기존 탐지 기법이 의존하는 신호를 가리는, 부하가 가득 찬 멀티코어 서버에서도 캐시 사이드 채널 공격을 안정적으로 탐지할 수 있을까?"
+approach.en = "In Intel Xeon Scalable processors, every core shares a mesh node with a slice of the last-level cache, each physical address maps to a fixed slice, and the mesh routes data statically. The cache accesses of an attack therefore travel along predictable paths. The method monitors the traffic on each node's four mesh channels (up, down, left and right), treats it as a multi-channel time series, and classifies it with a lightweight Transformer-based model."
+approach.zh = "在 Intel Xeon Scalable 处理器中，每个核心与一个末级缓存切片位于同一个 mesh 节点，每个物理地址固定映射到某个切片，且 mesh 采用静态路由，因此攻击产生的缓存访问会沿可预测的路径传输。该方法监测每个节点上、下、左、右四个 mesh 通道的流量，将其视为多通道时间序列，并用轻量级的 Transformer 模型进行分类。"
+approach.ko = "Intel Xeon Scalable 프로세서에서는 각 코어가 라스트 레벨 캐시 슬라이스와 함께 하나의 메시 노드에 위치하고, 물리 주소는 고정된 슬라이스에 매핑되며, 메시는 정적 라우팅을 사용합니다. 따라서 공격이 일으키는 캐시 접근은 예측 가능한 경로를 따라 이동합니다. 이 기법은 각 노드의 상·하·좌·우 네 메시 채널의 트래픽을 모니터링해 다채널 시계열로 다루고, 경량 Transformer 기반 모델로 분류합니다."
+contributions.en = [
+  "A detection method based on inter-core traffic in the mesh interconnect that stays effective under heavy concurrent workloads.",
+  "Evaluation against Flush+Reload, Prime+Probe, Evict+Reload and Flush+Flush, with the PARSEC 3.0 suite running as concurrent workload: an average F1-score of 0.94 on a fully loaded 10-core Xeon processor, 0.33 higher than prior detectors.",
+  "An average F1-score of 0.94 also on 16-core and 28-core processors, with an average runtime overhead of 2.0% across the three systems.",
+]
+contributions.zh = [
+  "提出一种基于 mesh 互连中核间流量的检测方法，在高并发负载下依然有效。",
+  "以 PARSEC 3.0 作为并发负载，针对 Flush+Reload、Prime+Probe、Evict+Reload 与 Flush+Flush 进行评估：在满负载的 10 核 Xeon 处理器上平均 F1 分数达 0.94，比已有检测方法高 0.33。",
+  "在 16 核与 28 核处理器上平均 F1 分数同样为 0.94，三套系统的平均运行时开销为 2.0%。",
+]
+contributions.ko = [
+  "메시 인터커넥트의 코어 간 트래픽에 기반해, 동시 실행 워크로드가 많은 상황에서도 효과적인 탐지 기법을 제안했습니다.",
+  "PARSEC 3.0을 동시 워크로드로 실행하면서 Flush+Reload, Prime+Probe, Evict+Reload, Flush+Flush 공격을 평가했으며, 부하가 가득 찬 10코어 Xeon 프로세서에서 평균 F1 점수 0.94로 기존 탐지 기법보다 0.33 높았습니다.",
+  "16코어와 28코어 프로세서에서도 평균 F1 점수 0.94를 보였으며, 세 시스템의 평균 런타임 오버헤드는 2.0%였습니다.",
+]
+platforms.en = "Intel Xeon Scalable processors: two Cascade Lake models (10 and 16 cores) and one Ice Lake model (28 cores)."
+platforms.zh = "Intel Xeon Scalable 处理器：两款 Cascade Lake（10 核、16 核）与一款 Ice Lake（28 核）。"
+platforms.ko = "Intel Xeon Scalable 프로세서: Cascade Lake 두 모델(10코어, 16코어)과 Ice Lake 한 모델(28코어)."
+publications = ["bian2025detecting"]
+
+[[project]]
+id = "ics-anomaly-detection"
+earlier = true
+status = "published"
+status_text.en = "Published · Journal of IKEEE 2020"
+status_text.zh = "已发表 · Journal of IKEEE 2020"
+status_text.ko = "게재 · 전기전자학회논문지 2020"
+themes = []
+title.en = "Unsupervised Anomaly Detection for Industrial Control Systems"
+title.zh = "面向工业控制系统的无监督异常检测"
+title.ko = "산업제어시스템을 위한 비지도 이상 탐지"
+figure = "images/research/ikeee20-framework.png"
+figure_alt.en = "Block diagram of SG-IRA: training, validation and test data go through preprocessing (normalization and denoising) into a stacked GRU model; residuals of the pre-trained model are analyzed to label anomalous sections"
+figure_caption.en = "Overall scheme of SG-IRA. Fig. 4 of the Journal of IKEEE paper (CC BY-NC 3.0)."
+figure_caption.zh = "SG-IRA 的整体框架。图片来自 Journal of IKEEE 论文图 4（CC BY-NC 3.0）。"
+figure_caption.ko = "SG-IRA의 전체 구조. 전기전자학회논문지 논문의 그림 4 (CC BY-NC 3.0)."
+background.en = "Cyber attacks on industrial control systems can cause serious damage, yet labeled examples of attacks are scarce, which limits supervised detectors."
+background.zh = "针对工业控制系统的网络攻击可能造成严重破坏，但带标签的攻击样本十分稀少，限制了有监督检测方法。"
+background.ko = "산업제어시스템에 대한 사이버 공격은 심각한 피해를 일으킬 수 있지만, 레이블이 있는 공격 데이터가 매우 부족해 지도 학습 기반 탐지에 한계가 있습니다."
+problem.en = "Can anomalies be detected from raw sensor streams without any pre-labeled data?"
+problem.zh = "能否在没有任何预先标注数据的情况下，直接从原始传感器数据流中检测异常？"
+problem.ko = "사전에 레이블링된 데이터 없이 원시 센서 데이터 스트림만으로 이상을 탐지할 수 있을까?"
+approach.en = "SG-IRA (Stacked GRU – Infrequent Residual Analysis): a stacked GRU model predicts the sensor values, and anomalies are detected from the residual between prediction and measurement, with a detection threshold that adapts through frequency analysis instead of a fixed constant."
+approach.zh = "SG-IRA（Stacked GRU – Infrequent Residual Analysis）：用堆叠 GRU 模型预测传感器数值，再根据预测值与实测值之间的残差检测异常；检测阈值通过频率分析动态调整，而非固定常数。"
+approach.ko = "SG-IRA(Stacked GRU – Infrequent Residual Analysis): 적층 GRU 모델로 센서 값을 예측하고, 예측값과 실측값의 차이(잔차)로 이상을 탐지합니다. 탐지 임계값은 고정 상수가 아니라 빈도 분석으로 동적으로 조정합니다."
+contributions.en = [
+  "Trains on raw sensor streams without labeled data.",
+  "Improves the F1-score by 5.9% over the baseline model on the HAI 2.0 validation dataset.",
+  "Related competition result: 9th of 267 teams at HAICon 2020, an AI competition on industrial control system security threat detection.",
+]
+contributions.zh = [
+  "无需带标签数据，直接在原始传感器数据流上训练。",
+  "在 HAI 2.0 验证数据集上，F1 分数比基线模型提高 5.9%。",
+  "相关竞赛成绩：HAICon 2020 工业控制系统安全威胁检测 AI 竞赛，267 支队伍中第 9 名。",
+]
+contributions.ko = [
+  "레이블 없이 원시 센서 데이터 스트림으로 학습합니다.",
+  "HAI 2.0 검증 데이터셋에서 기준 모델 대비 F1 점수를 5.9% 향상했습니다.",
+  "관련 대회 성과: HAICon 2020 산업제어시스템 보안위협 탐지 AI 경진대회 267팀 중 9위.",
+]
+platforms.en = "HAI datasets (versions 1.0 and 2.0) collected from an industrial control system testbed."
+platforms.zh = "采集自工业控制系统测试平台的 HAI 数据集（1.0 与 2.0 版）。"
+platforms.ko = "산업제어시스템 테스트베드에서 수집된 HAI 데이터셋 (1.0 및 2.0 버전)."
+publications = ["bian2020detecting"]

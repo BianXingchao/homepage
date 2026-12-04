@@ -1,0 +1,21 @@
+# News on the home page, newest first. To add an item, copy an [[item]] block to the top.
+# date is "YYYY-MM" (or "YYYY"); text may contain links. A missing zh or ko text
+# falls back to English. Then run:  python _source/build.py
+
+[[item]]
+date = "2025-03"
+text.en = '''Paper on detecting cache-based side-channel attacks by monitoring mesh interconnect traffic published at <a href="publications.html#bian2025detecting">ACM SAC 2025</a>.'''
+text.zh = '''关于通过监测 mesh 互连流量检测基于缓存的侧信道攻击的论文发表于 <a href="publications.html#bian2025detecting">ACM SAC 2025</a>。'''
+text.ko = '''메시 인터커넥트 트래픽 모니터링을 통해 캐시 기반 사이드 채널 공격을 탐지하는 논문이 <a href="publications.html#bian2025detecting">ACM SAC 2025</a>에 게재되었습니다.'''
+
+[[item]]
+date = "2020-12"
+text.en = '''Paper on unsupervised anomaly detection in time-series data published in the <a href="publications.html#bian2020detecting">Journal of IKEEE</a>.'''
+text.zh = '''关于时序数据无监督异常检测的论文发表于 <a href="publications.html#bian2020detecting">Journal of IKEEE</a>。'''
+text.ko = '''비지도 학습 기반 시계열 데이터 이상 탐지 논문이 <a href="publications.html#bian2020detecting">전기전자학회논문지(Journal of IKEEE)</a>에 게재되었습니다.'''
+
+[[item]]
+date = "2020-03"
+text.en = "Joined the Computing Platforms Lab (CPL) at SKKU as a Ph.D. student."
+text.zh = "加入成均馆大学计算平台实验室（CPL），攻读博士学位。"
+text.ko = "성균관대학교 컴퓨팅플랫폼연구실(CPL)에 박사과정생으로 합류했습니다."
